@@ -1,0 +1,365 @@
+{
+  "serveurs": [
+    {
+      "nom": "srv-01",
+      "ip": "192.168.0.11",
+      "os": "Rocky Linux 9",
+      "environnement": "Préproduction",
+      "localisation": "Nice",
+      "etat": "running",
+      "cpu": 53,
+      "memoire": 16,
+      "disque": 34,
+      "uptime_jours": 256,
+      "services": [
+        "nginx",
+        "prometheus"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-02",
+      "ip": "192.168.0.12",
+      "os": "Debian 12",
+      "environnement": "Test",
+      "localisation": "Nice",
+      "etat": "stopped",
+      "cpu": 42,
+      "memoire": 37,
+      "disque": 82,
+      "uptime_jours": 51,
+      "services": [
+        "grafana",
+        "postgresql",
+        "docker"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-03",
+      "ip": "192.168.0.13",
+      "os": "Rocky Linux 9",
+      "environnement": "Développement",
+      "localisation": "Paris",
+      "etat": "running",
+      "cpu": 25,
+      "memoire": 55,
+      "disque": 66,
+      "uptime_jours": 118,
+      "services": [
+        "nginx",
+        "jenkins"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-04",
+      "ip": "192.168.0.14",
+      "os": "Ubuntu 24.04",
+      "environnement": "Préproduction",
+      "localisation": "Marseille",
+      "etat": "running",
+      "cpu": 99,
+      "memoire": 83,
+      "disque": 96,
+      "uptime_jours": 71,
+      "services": [
+        "gitlab-runner",
+        "jenkins",
+        "nginx",
+        "docker"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-05",
+      "ip": "192.168.0.15",
+      "os": "Ubuntu 24.04",
+      "environnement": "Développement",
+      "localisation": "Marseille",
+      "etat": "running",
+      "cpu": 0,
+      "memoire": 44,
+      "disque": 25,
+      "uptime_jours": 115,
+      "services": [
+        "postgresql",
+        "prometheus",
+        "docker",
+        "redis"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-06",
+      "ip": "192.168.0.16",
+      "os": "Windows Server 2022",
+      "environnement": "Préproduction",
+      "localisation": "Nice",
+      "etat": "stopped",
+      "cpu": 35,
+      "memoire": 100,
+      "disque": 23,
+      "uptime_jours": 303,
+      "services": [
+        "redis",
+        "grafana",
+        "docker"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-07",
+      "ip": "192.168.0.17",
+      "os": "Windows Server 2022",
+      "environnement": "Test",
+      "localisation": "Paris",
+      "etat": "running",
+      "cpu": 92,
+      "memoire": 29,
+      "disque": 78,
+      "uptime_jours": 178,
+      "services": [
+        "postgresql",
+        "docker",
+        "prometheus"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-08",
+      "ip": "192.168.0.18",
+      "os": "Rocky Linux 9",
+      "environnement": "Préproduction",
+      "localisation": "Paris",
+      "etat": "running",
+      "cpu": 94,
+      "memoire": 93,
+      "disque": 22,
+      "uptime_jours": 5,
+      "services": [
+        "jenkins",
+        "redis"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-09",
+      "ip": "192.168.0.19",
+      "os": "Rocky Linux 9",
+      "environnement": "Test",
+      "localisation": "Nice",
+      "etat": "running",
+      "cpu": 95,
+      "memoire": 58,
+      "disque": 57,
+      "uptime_jours": 52,
+      "services": [
+        "gitlab-runner",
+        "prometheus",
+        "redis"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-10",
+      "ip": "192.168.0.20",
+      "os": "Ubuntu 24.04",
+      "environnement": "Préproduction",
+      "localisation": "Lyon",
+      "etat": "running",
+      "cpu": 11,
+      "memoire": 69,
+      "disque": 26,
+      "uptime_jours": 282,
+      "services": [
+        "nginx",
+        "jenkins",
+        "docker",
+        "postgresql"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-11",
+      "ip": "192.168.0.21",
+      "os": "Windows Server 2022",
+      "environnement": "Préproduction",
+      "localisation": "Marseille",
+      "etat": "stopped",
+      "cpu": 26,
+      "memoire": 13,
+      "disque": 38,
+      "uptime_jours": 280,
+      "services": [
+        "jenkins",
+        "docker",
+        "nginx"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-12",
+      "ip": "192.168.0.22",
+      "os": "Debian 12",
+      "environnement": "Préproduction",
+      "localisation": "Nice",
+      "etat": "running",
+      "cpu": 27,
+      "memoire": 21,
+      "disque": 44,
+      "uptime_jours": 238,
+      "services": [
+        "gitlab-runner",
+        "grafana",
+        "redis"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-13",
+      "ip": "192.168.0.23",
+      "os": "Windows Server 2022",
+      "environnement": "Développement",
+      "localisation": "Paris",
+      "etat": "stopped",
+      "cpu": 73,
+      "memoire": 97,
+      "disque": 34,
+      "uptime_jours": 176,
+      "services": [
+        "nginx",
+        "docker",
+        "grafana",
+        "postgresql"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-14",
+      "ip": "192.168.0.24",
+      "os": "Debian 12",
+      "environnement": "Production",
+      "localisation": "Lyon",
+      "etat": "running",
+      "cpu": 79,
+      "memoire": 61,
+      "disque": 68,
+      "uptime_jours": 30,
+      "services": [
+        "docker",
+        "gitlab-runner",
+        "nginx",
+        "jenkins"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-15",
+      "ip": "192.168.0.25",
+      "os": "Ubuntu 24.04",
+      "environnement": "Préproduction",
+      "localisation": "Paris",
+      "etat": "running",
+      "cpu": 11,
+      "memoire": 17,
+      "disque": 43,
+      "uptime_jours": 241,
+      "services": [
+        "grafana",
+        "docker",
+        "gitlab-runner"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-16",
+      "ip": "192.168.0.26",
+      "os": "Debian 12",
+      "environnement": "Production",
+      "localisation": "Lyon",
+      "etat": "running",
+      "cpu": 71,
+      "memoire": 12,
+      "disque": 74,
+      "uptime_jours": 179,
+      "services": [
+        "nginx",
+        "docker",
+        "gitlab-runner"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-17",
+      "ip": "192.168.0.27",
+      "os": "Debian 12",
+      "environnement": "Développement",
+      "localisation": "Marseille",
+      "etat": "running",
+      "cpu": 75,
+      "memoire": 94,
+      "disque": 64,
+      "uptime_jours": 234,
+      "services": [
+        "docker",
+        "jenkins",
+        "prometheus",
+        "grafana"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-18",
+      "ip": "192.168.0.28",
+      "os": "Rocky Linux 9",
+      "environnement": "Préproduction",
+      "localisation": "Lyon",
+      "etat": "running",
+      "cpu": 53,
+      "memoire": 36,
+      "disque": 85,
+      "uptime_jours": 288,
+      "services": [
+        "redis",
+        "grafana"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-19",
+      "ip": "192.168.0.29",
+      "os": "Windows Server 2022",
+      "environnement": "Test",
+      "localisation": "Marseille",
+      "etat": "running",
+      "cpu": 38,
+      "memoire": 68,
+      "disque": 86,
+      "uptime_jours": 175,
+      "services": [
+        "gitlab-runner",
+        "jenkins"
+      ],
+      "alertes": []
+    },
+    {
+      "nom": "srv-20",
+      "ip": "192.168.0.30",
+      "os": "Debian 12",
+      "environnement": "Production",
+      "localisation": "Nice",
+      "etat": "running",
+      "cpu": 80,
+      "memoire": 30,
+      "disque": 42,
+      "uptime_jours": 235,
+      "services": [
+        "jenkins",
+        "redis",
+        "nginx"
+      ],
+      "alertes": []
+    }
+  ]
+}
